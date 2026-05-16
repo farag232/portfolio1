@@ -9,12 +9,12 @@ import { LuxuryAmbient } from "./components/clinic/LuxuryAmbient";
 import { PremiumExperience } from "./components/clinic/PremiumExperience";
 import { Services } from "./components/clinic/Services";
 import { SoundWaveSection } from "./components/clinic/SoundWaveSection";
+import { StickyBottomNav } from "./components/clinic/StickyBottomNav";
 import { Testimonials } from "./components/clinic/Testimonials";
-import { WhatsAppFloat } from "./components/clinic/WhatsAppFloat";
 
 export default function Home() {
   return (
-    <div className="relative min-h-full overflow-x-hidden">
+    <div className="relative min-h-full overflow-x-hidden pb-28 sm:pb-32">
       <LuxuryAmbient />
       <PremiumExperience />
       <ClinicNavbar />
@@ -30,7 +30,7 @@ export default function Home() {
         <ContactSection />
       </main>
       <ClinicFooter />
-      <WhatsAppFloat />
+      <StickyBottomNav />
     </div>
   );
 }

@@ -11,6 +11,11 @@ export const en: Dictionary = {
     contact: "Contact",
     book: "Book a session",
   },
+  bottomNav: {
+    whatsapp: "WhatsApp",
+    call: "Call now",
+    book: "Book appointment",
+  },
   a11y: {
     openMenu: "Open navigation menu",
     whatsappFloat: "Open WhatsApp chat with the clinic",

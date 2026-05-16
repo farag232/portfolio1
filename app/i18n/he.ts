@@ -11,6 +11,11 @@ export const he: Dictionary = {
     contact: "יצירת קשר",
     book: "קביעת פגישה",
   },
+  bottomNav: {
+    whatsapp: "וואטסאפ",
+    call: "התקשרו עכשיו",
+    book: "קביעת פגישה",
+  },
   a11y: {
     openMenu: "פתיחת תפריט ניווט",
     whatsappFloat: "פתיחת שיחה בוואטסאפ עם הקליניקה",

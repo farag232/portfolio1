@@ -20,6 +20,11 @@ export type FaqItem = { q: string; a: string };
 export type Dictionary = {
   brandName: string;
   nav: NavDict;
+  bottomNav: {
+    whatsapp: string;
+    call: string;
+    book: string;
+  };
   a11y: {
     openMenu: string;
     whatsappFloat: string;

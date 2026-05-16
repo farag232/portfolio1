@@ -11,6 +11,11 @@ export const ar: Dictionary = {
     contact: "تواصل",
     book: "حجز جلسة",
   },
+  bottomNav: {
+    whatsapp: "واتساب",
+    call: "اتصلوا الآن",
+    book: "حجز موعد",
+  },
   a11y: {
     openMenu: "فتح قائمة التنقل",
     whatsappFloat: "فتح محادثة واتساب مع العيادة",
