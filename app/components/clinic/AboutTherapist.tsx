@@ -1,11 +1,14 @@
 "use client";
 
+import Image from "next/image";
+import { motion, useReducedMotion } from "framer-motion";
 import { site } from "@/app/data/site";
 import { SectionReveal } from "./SectionReveal";
 import { useI18n } from "./I18nProvider";
 
 export function AboutTherapist() {
   const { dict } = useI18n();
+  const reduce = useReducedMotion();
   const p1 = dict.about.p1.replace("{{name}}", site.therapistName).replace("{{city}}", site.city);
 
   return (
@@ -20,16 +23,23 @@ export function AboutTherapist() {
 
         <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:items-start">
           <SectionReveal className="lg:col-span-5" delay={0.08}>
-            <div className="glass-panel glass-card-interactive glow-ring relative overflow-hidden rounded-[1.75rem] sm:rounded-[2rem]">
+            <div className="glass-panel glass-card-interactive glow-ring group relative overflow-hidden rounded-[1.75rem] p-3 sm:rounded-[2rem] sm:p-4">
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-pink-glow/10 via-transparent to-cyan-glow/10" />
-              <div className="relative aspect-[4/5] w-full">
-                <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
-                  <p className="text-sm font-medium leading-relaxed text-mist-muted">
-                    {dict.about.imageCaption}
-                    <span className="mt-3 block text-xs text-mist-muted/70">{dict.about.imageNote}</span>
-                  </p>
-                </div>
-              </div>
+              <div className="pointer-events-none absolute -inset-10 bg-[radial-gradient(circle_at_50%_10%,rgba(240,168,216,0.2),transparent_52%)] opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
+              <motion.div
+                className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.35rem] bg-white/5 sm:rounded-[1.75rem]"
+                animate={reduce ? undefined : { y: [0, -8, 0] }}
+                transition={reduce ? undefined : { duration: 6, repeat: Infinity, ease: "easeInOut" }}
+              >
+                <Image
+                  src="/therapy-session.png"
+                  alt={dict.about.imageCaption}
+                  fill
+                  sizes="(min-width: 1024px) 420px, (min-width: 640px) 480px, calc(100vw - 56px)"
+                  className="object-cover object-center transition duration-700 ease-out group-hover:scale-105 group-hover:brightness-110"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-midnight/28 via-transparent to-white/8" />
+              </motion.div>
             </div>
           </SectionReveal>
 

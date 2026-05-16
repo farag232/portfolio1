@@ -2,9 +2,9 @@
 
 export const site = {
   clinicName: "קליניקה לטיפול במוזיקה",
-  therapistName: "[שם המטפלת]",
-  city: "[עיר]",
-  phoneDisplay: "[מספר טלפון]",
+  therapistName: "סאלי רמדאן",
+  city: "[פקיעין]",
+  phoneDisplay: "[מספר טלפון0509971317]",
   phoneHref: "tel:+972000000000",
   emailDisplay: "[אימייל]",
   emailHref: "mailto:therapy@example.com",

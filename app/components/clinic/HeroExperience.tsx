@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { site, WHATSAPP_LINK } from "@/app/data/site";
 import { useI18n } from "./I18nProvider";
@@ -72,65 +73,88 @@ export function HeroExperience() {
           hidden: {},
           visible: { transition: { staggerChildren: 0.14, delayChildren: reduce ? 0 : 0.15 } },
         }}
-        className="relative"
+        className="relative grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(280px,420px)] lg:gap-16"
       >
-        <motion.p
-          variants={{
-            hidden: { opacity: 0, y: 24 },
-            visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.75, ease: easeLux } },
-          }}
-          className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-medium tracking-wide text-mist-muted backdrop-blur-md sm:text-sm"
-        >
-          <span className="h-1.5 w-1.5 rounded-full bg-cyan-glow shadow-[0_0_12px_2px_rgba(94,231,223,0.55)]" />
-          {dict.hero.badgePrivate} {site.city}
-        </motion.p>
+        <div>
+          <motion.p
+            variants={{
+              hidden: { opacity: 0, y: 24 },
+              visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.75, ease: easeLux } },
+            }}
+            className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-medium tracking-wide text-mist-muted backdrop-blur-md sm:text-sm"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-cyan-glow shadow-[0_0_12px_2px_rgba(94,231,223,0.55)]" />
+            {dict.hero.badgePrivate} {site.city}
+          </motion.p>
 
-        <motion.h1
-          variants={{
-            hidden: { opacity: 0, y: 32 },
-            visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.9, ease: easeLux } },
-          }}
-          className="font-display mt-8 max-w-4xl text-4xl font-medium leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl lg:leading-[1.08]"
-        >
-          <span className="text-gradient-hero">{dict.hero.titleA}</span>
-          <span className="mt-3 block text-mist/95">{dict.hero.titleB}</span>
-        </motion.h1>
+          <motion.h1
+            variants={{
+              hidden: { opacity: 0, y: 32 },
+              visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.9, ease: easeLux } },
+            }}
+            className="font-display mt-8 max-w-4xl text-4xl font-medium leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl lg:leading-[1.08]"
+          >
+            <span className="text-gradient-hero">{dict.hero.titleA}</span>
+            <span className="mt-3 block text-mist/95">{dict.hero.titleB}</span>
+          </motion.h1>
 
-        <motion.p
-          variants={{
-            hidden: { opacity: 0, y: 28 },
-            visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.85, ease: easeLux } },
-          }}
-          className="mt-8 max-w-2xl text-lg leading-relaxed text-mist-muted sm:text-xl sm:leading-relaxed"
-        >
-          {dict.hero.lead}
-        </motion.p>
+          <motion.p
+            variants={{
+              hidden: { opacity: 0, y: 28 },
+              visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.85, ease: easeLux } },
+            }}
+            className="mt-8 max-w-2xl text-lg leading-relaxed text-mist-muted sm:text-xl sm:leading-relaxed"
+          >
+            {dict.hero.lead}
+          </motion.p>
+
+          <motion.div
+            variants={{
+              hidden: { opacity: 0, y: 24 },
+              visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.8, ease: easeLux } },
+            }}
+            className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center"
+          >
+            <motion.a
+              href="#contact"
+              whileHover={reduce ? undefined : { scale: 1.03, y: -2 }}
+              whileTap={reduce ? undefined : { scale: 0.98 }}
+              className="btn-primary-glow inline-flex items-center justify-center rounded-full px-9 py-4 text-sm font-semibold text-white"
+            >
+              {dict.hero.ctaBook}
+            </motion.a>
+            <motion.a
+              href={WHATSAPP_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={reduce ? undefined : { scale: 1.02, y: -2 }}
+              whileTap={reduce ? undefined : { scale: 0.98 }}
+              className="btn-glass inline-flex items-center justify-center rounded-full px-9 py-4 text-sm font-semibold text-mist"
+            >
+              {dict.hero.ctaWhatsapp}
+            </motion.a>
+          </motion.div>
+        </div>
 
         <motion.div
           variants={{
-            hidden: { opacity: 0, y: 24 },
-            visible: { opacity: 1, y: 0, transition: { duration: reduce ? 0 : 0.8, ease: easeLux } },
+            hidden: { opacity: 0, y: 30, scale: 0.96 },
+            visible: { opacity: 1, y: 0, scale: 1, transition: { duration: reduce ? 0 : 0.9, ease: easeLux } },
           }}
-          className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center"
+          whileHover={reduce ? undefined : { y: -8, scale: 1.015 }}
+          className="glass-panel glass-card-interactive glow-ring group relative mx-auto w-full max-w-sm overflow-hidden rounded-[2rem] p-3 sm:max-w-md sm:rounded-[2.5rem] sm:p-4 lg:mx-0"
         >
-          <motion.a
-            href="#contact"
-            whileHover={reduce ? undefined : { scale: 1.03, y: -2 }}
-            whileTap={reduce ? undefined : { scale: 0.98 }}
-            className="btn-primary-glow inline-flex items-center justify-center rounded-full px-9 py-4 text-sm font-semibold text-white"
-          >
-            {dict.hero.ctaBook}
-          </motion.a>
-          <motion.a
-            href={WHATSAPP_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
-            whileHover={reduce ? undefined : { scale: 1.02, y: -2 }}
-            whileTap={reduce ? undefined : { scale: 0.98 }}
-            className="btn-glass inline-flex items-center justify-center rounded-full px-9 py-4 text-sm font-semibold text-mist"
-          >
-            {dict.hero.ctaWhatsapp}
-          </motion.a>
+          <div className="pointer-events-none absolute -inset-12 bg-[radial-gradient(circle_at_50%_0%,rgba(94,231,223,0.18),transparent_55%)] opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
+          <div className="relative aspect-square overflow-hidden rounded-[1.5rem] bg-white/5 sm:rounded-[2rem]">
+            <Image
+              src="/profile-new.jpg"
+              alt={dict.brandName}
+              fill
+              priority
+              sizes="(min-width: 1024px) 420px, (min-width: 640px) 448px, calc(100vw - 56px)"
+              className="object-cover transition duration-700 ease-out group-hover:scale-105 group-hover:brightness-110"
+            />
+          </div>
         </motion.div>
       </motion.div>
     </>
