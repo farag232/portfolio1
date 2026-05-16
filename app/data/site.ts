@@ -12,7 +12,7 @@ export const site = {
 } as const;
 
 /** מספר וואטסאפ בפורמט בינלאומי ללא + */
-export const WHATSAPP_NUMBER = "972509971317";
+export const WHATSAPP_NUMBER = "972506385831";
 
 /** הודעת פתיחה בעברית — נשלחת מראש בכל קישורי וואטסאפ */
 export const whatsappDefaultMessage = "שלום, אשמח לשמוע על טיפול במוזיקה";
