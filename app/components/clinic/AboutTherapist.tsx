@@ -20,7 +20,7 @@ export function AboutTherapist() {
 
         <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:items-start">
           <SectionReveal className="lg:col-span-5" delay={0.08}>
-            <div className="glass-panel glow-ring relative overflow-hidden rounded-[1.75rem] sm:rounded-[2rem]">
+            <div className="glass-panel glass-card-interactive glow-ring relative overflow-hidden rounded-[1.75rem] sm:rounded-[2rem]">
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-pink-glow/10 via-transparent to-cyan-glow/10" />
               <div className="relative aspect-[4/5] w-full">
                 <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
@@ -44,7 +44,7 @@ export function AboutTherapist() {
               {dict.about.bullets.map((item) => (
                 <li
                   key={item}
-                  className="glass-panel flex items-start gap-3 rounded-2xl px-4 py-3.5 text-sm text-mist/95"
+                  className="glass-panel glass-card-interactive flex items-start gap-3 rounded-2xl px-4 py-3.5 text-sm text-mist/95"
                 >
                   <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-cyan-glow shadow-[0_0_12px_rgba(94,231,223,0.55)]" />
                   <span>{item}</span>

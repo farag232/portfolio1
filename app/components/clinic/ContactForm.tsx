@@ -66,7 +66,7 @@ export function ContactForm() {
   }
 
   return (
-    <div className="glass-panel rounded-2xl p-5 sm:rounded-3xl sm:p-6">
+    <div className="glass-panel glass-card-interactive rounded-2xl p-5 sm:rounded-3xl sm:p-6">
       <p className="text-sm font-semibold text-mist">{dict.contact.formTitle}</p>
 
       <AnimatePresence mode="wait">

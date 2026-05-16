@@ -19,7 +19,7 @@ export function FAQ() {
         <div className="mt-12 max-w-3xl space-y-3">
           {dict.faq.items.map((item, i) => (
             <SectionReveal key={i} delay={i * 0.06}>
-              <details className="group glass-panel rounded-2xl p-5 open:bg-white/[0.07] sm:rounded-3xl sm:p-6">
+              <details className="group glass-panel glass-card-interactive rounded-2xl p-5 open:bg-white/[0.07] sm:rounded-3xl sm:p-6">
                 <summary className="cursor-pointer list-none text-start font-semibold text-mist marker:content-none [&::-webkit-details-marker]:hidden">
                   <span className="flex items-start justify-between gap-3">
                     <span>{item.q}</span>

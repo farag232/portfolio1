@@ -6,6 +6,7 @@ import { ClinicNavbar } from "./components/clinic/ClinicNavbar";
 import { ContactSection } from "./components/clinic/ContactSection";
 import { FAQ } from "./components/clinic/FAQ";
 import { LuxuryAmbient } from "./components/clinic/LuxuryAmbient";
+import { PremiumExperience } from "./components/clinic/PremiumExperience";
 import { Services } from "./components/clinic/Services";
 import { SoundWaveSection } from "./components/clinic/SoundWaveSection";
 import { Testimonials } from "./components/clinic/Testimonials";
@@ -15,6 +16,7 @@ export default function Home() {
   return (
     <div className="relative min-h-full overflow-x-hidden">
       <LuxuryAmbient />
+      <PremiumExperience />
       <ClinicNavbar />
       <main className="relative z-10">
         <ClinicHero />

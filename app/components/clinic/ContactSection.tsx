@@ -21,6 +21,7 @@ export function ContactSection() {
           <div className="glass-panel glow-ring relative overflow-hidden rounded-[2rem] p-8 sm:p-12 lg:p-14">
             <motion.div className="pointer-events-none absolute -end-28 -top-28 h-80 w-80 rounded-full bg-purple-soft/30 blur-3xl" />
             <motion.div className="pointer-events-none absolute -bottom-32 -start-24 h-80 w-80 rounded-full bg-pink-glow/20 blur-3xl" />
+            <div className="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-cyan-glow/40 to-transparent" />
 
             <div className="relative grid gap-12 lg:grid-cols-2 lg:gap-16">
               <motion.div>
@@ -49,7 +50,7 @@ export function ContactSection() {
                     rel="noopener noreferrer"
                     whileHover={{ y: -3, scale: 1.01 }}
                     whileTap={{ scale: 0.99 }}
-                    className="glass-panel flex items-center justify-between gap-4 rounded-2xl px-5 py-4 transition hover:border-cyan-glow/35"
+                    className="glass-panel glass-card-interactive flex items-center justify-between gap-4 rounded-2xl px-5 py-4 transition hover:border-cyan-glow/35"
                   >
                     <div>
                       <p className="text-xs font-semibold tracking-wide text-lavender">{dict.contact.waLabel}</p>
@@ -63,7 +64,7 @@ export function ContactSection() {
                   <motion.a
                     href={site.phoneHref}
                     whileHover={{ y: -2 }}
-                    className="glass-panel flex flex-col rounded-2xl px-5 py-4 transition hover:border-white/25"
+                    className="glass-panel glass-card-interactive flex flex-col rounded-2xl px-5 py-4 transition hover:border-white/25"
                   >
                     <p className="text-xs font-semibold tracking-wide text-lavender">{dict.contact.phoneLabel}</p>
                     <p className="mt-1 text-lg font-semibold text-mist">{site.phoneDisplay}</p>
@@ -72,7 +73,7 @@ export function ContactSection() {
                   <motion.a
                     href={site.emailHref}
                     whileHover={{ y: -2 }}
-                    className="glass-panel flex flex-col rounded-2xl px-5 py-4 transition hover:border-white/25"
+                    className="glass-panel glass-card-interactive flex flex-col rounded-2xl px-5 py-4 transition hover:border-white/25"
                   >
                     <p className="text-xs font-semibold tracking-wide text-lavender">{dict.contact.emailLabel}</p>
                     <p className="mt-1 font-medium text-mist">{site.emailDisplay}</p>
